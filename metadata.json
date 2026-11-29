@@ -1,0 +1,6 @@
+{
+  "name": "DroidFS",
+  "description": "Personal Android file manager and explorer with a built-in Linux terminal (sudo, su, apt, pkg), multi-language script runner, and GitHub repository integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
